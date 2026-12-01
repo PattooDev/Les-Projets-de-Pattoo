@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Techno & Découvertes — Les projets de Pattoo</title><meta name="description" content="Trois découvertes technologiques vérifiées chaque jour, visibles pendant 72 heures.">
+<title>Techno & Découvertes — Les projets de Pattoo</title><meta name="description" content="Découvertes technologiques vérifiées, avec les dernières publications conservées en cas de pause.">
 <link rel="canonical" href="https://les-projets-de-pattoo.vercel.app/techno.html"><link rel="stylesheet" href="styles.css">
 <style>
 .tech-hero{padding:48px 0;background:radial-gradient(ellipse at top,rgba(74,170,196,.15),transparent 65%),#0b0e13}
@@ -12,7 +12,7 @@
 </style></head><body>
 <header class="tech-hero"><div class="wrap"><a class="button" href="index.html">← Les projets de Pattoo</a>
 <p class="eyebrow" style="margin-top:32px">ACTUALITÉS • IA • LINUX • INVENTIONS • WEB</p>
-<h1>🔬 Techno &amp; Découvertes</h1><p class="lead">Trois découvertes sélectionnées chaque jour, vérifiées et accompagnées de leurs sources. Les articles restent visibles 72 heures, puis quittent automatiquement cette page.</p>
+<h1>🔬 Techno &amp; Découvertes</h1><p class="lead">Objectif : trois découvertes sélectionnées chaque jour, vérifiées et accompagnées de leurs sources. Les articles récents sont prioritaires ; les trois dernières découvertes restent visibles en cas de pause.</p>
 <p class="tech-meta">Lecture gratuite • Liens vers les sources • Aucun compte requis</p></div></header>
 <main><section class="section"><div class="wrap"><div class="section-head"><h2>Les découvertes récentes</h2><p>Les articles sont affichés par date de publication sur ce site, du plus récent au plus ancien.</p></div>
 <div id="tech-status" class="tech-empty" role="status">Chargement des découvertes…</div><div id="tech-list" class="tech-grid" aria-live="polite"></div>
@@ -29,16 +29,19 @@ try{
  if(!Array.isArray(payload.articles))throw new Error('Format invalide');
  const now=Date.now(),windowMs=72*60*60*1000;
  const safeUrl=(s)=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
- const recent=payload.articles.filter(a=>{const t=Date.parse(a.published_at);return Number.isFinite(t)&&t<=now&&now-t<windowMs&&a.title&&a.summary&&safeUrl(a.source_url)})
- .sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at)).slice(0,9);
- if(!recent.length){status.textContent='Aucune découverte publiée au cours des dernières 72 heures. Revenez bientôt !';return}
- status.hidden=true;
- for(const a of recent){
+ const valid=payload.articles.filter(a=>{const t=Date.parse(a.published_at);return Number.isFinite(t)&&t<=now&&a.title&&a.summary&&safeUrl(a.source_url)})
+ .sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));
+ const recent=valid.filter(a=>now-Date.parse(a.published_at)<windowMs).slice(0,9);
+ const visible=recent.length?recent:valid.slice(0,3);
+ if(!visible.length){status.textContent='Aucune découverte disponible pour le moment.';return}
+ if(recent.length){status.hidden=true}else{status.textContent='En attendant les prochaines nouveautés, retrouvez les trois dernières découvertes publiées. Leurs dates originales sont conservées.'}
+ for(const a of visible){
  const article=document.createElement('article');article.className='card tech-card';
  if(a.image_url&&safeUrl(a.image_url)){const img=document.createElement('img');img.src=safeUrl(a.image_url);img.alt=a.image_alt||'Illustration de la découverte';img.loading='lazy';img.referrerPolicy='no-referrer';article.append(img)}
  const category=document.createElement('p');category.className='eyebrow';category.textContent=a.category||'Technologie';article.append(category);
  const title=document.createElement('h3');title.textContent=a.title;article.append(title);
  const date=document.createElement('time');date.dateTime=a.published_at;date.textContent='Publié sur le site le '+new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'Europe/Paris'}).format(new Date(a.published_at));article.append(date);
+ if(now-Date.parse(a.published_at)>=windowMs){const archive=document.createElement('p');archive.className='tech-meta';archive.textContent='Archive • publication de plus de 72 heures';article.append(archive)}
  if(a.source_date){const original=document.createElement('p');original.className='tech-meta';original.textContent='Source : '+a.source_date+(a.is_older?' • Découverte plus ancienne':'');article.append(original)}
  const summary=document.createElement('p');summary.textContent=a.summary;article.append(summary);
  const link=document.createElement('a');link.className='text-link';link.href=safeUrl(a.source_url);link.target='_blank';link.rel='noopener noreferrer';link.textContent='Lire la source →';article.append(link);
