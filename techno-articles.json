@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "title": "ESP32 : un arrosage automatique avec protections de la pompe",
+      "summary": "Le projet ESP32 Failsafe Watering utilise un capteur d’humidité du sol et commande une pompe par impulsions. Le logiciel détecte certaines anomalies du capteur et limite la durée de pompage. Le code est sous licence MIT ; le matériel reste à acheter et le montage doit être testé.",
+      "category": "Électronique et bricolage",
+      "source_url": "https://www.opensourceforu.com/2026/12/open-source-esp32-watering-controller-adds-pump-safety-checks/",
+      "source_date": "3 décembre 2026",
+      "published_at": "2026-12-04T08:21:54+01:00",
+      "is_older": false
+    },
+    {
+      "title": "NixOS 26.11 : une nouvelle version de Linux à configuration déclarative",
+      "summary": "La distribution libre Zokor intègre GNOME 51, GCC 16 et de nombreux paquets actualisés. Les correctifs sont prévus jusqu’au 30 juin 2027. La configuration déclarative permet de décrire le système dans des fichiers reproductibles.",
+      "category": "Linux et matériel",
+      "source_url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source_date": "3 décembre 2026",
+      "published_at": "2026-12-04T08:21:54+01:00",
+      "is_older": false
+    },
+    {
+      "title": "TinyGo 0.45 : davantage de possibilités pour les microcontrôleurs",
+      "summary": "Le compilateur libre pour Go améliore la compilation et ajoute une prise en charge initiale de l’ESP32-P4, ainsi que de nouvelles cartes dont l’Arduino Nano R4. Cette version nécessite Go 1.26 ou plus récent.",
+      "category": "Électronique et bricolage",
+      "source_url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "source_date": "1 décembre 2026",
+      "published_at": "2026-12-04T08:21:54+01:00",
+      "is_older": false
+    },
+    {
       "title": "Ohmwork : apprendre l’électronique avec des circuits interactifs",
       "summary": "Ce cours libre propose des simulations modifiables dans le navigateur, sans installation ni compte. Les leçons abordent les composants, les signaux et l’analyse de cartes comme Arduino Uno et Raspberry Pi Pico. Le projet est sous licence MIT.",
       "category": "Électronique et bricolage",
