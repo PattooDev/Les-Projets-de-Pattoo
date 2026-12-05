@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "title": "FyshOS 0.1 : un nouveau bureau Linux écrit en Go",
+      "summary": "Cette distribution basée sur Debian propose Tyde, un bureau utilisant Go et Fyne sous X.org, avec ses propres applications. Cette première version reste jeune : mieux vaut la tester avant de remplacer son système habituel.",
+      "category": "Linux et matériel",
+      "published_at": "2026-12-05T08:55:42+01:00",
+      "source_url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
+      "source_date": "4 décembre 2026",
+      "is_older": false
+    },
+    {
+      "title": "Ollama 0.40.21 : un nouveau modèle Qwen pour l’IA locale",
+      "summary": "La nouvelle version annonce la disponibilité de Qwen4-35B-A3B et actualise son moteur llama.cpp. Les besoins en mémoire dépendent du modèle et de sa quantification ; la compatibilité avec une machine donnée reste à vérifier.",
+      "category": "IA et développement",
+      "published_at": "2026-12-05T08:55:42+01:00",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "source_date": "4 décembre 2026",
+      "is_older": false
+    },
+    {
+      "title": "KoboldCpp 1.126 : améliorations pour l’IA locale",
+      "summary": "Cette version ajoute plusieurs modèles, améliore la compatibilité avec Ollama et corrige des problèmes de rechargement de modèles. Elle interdit également le chargement distant de fichiers de configuration MCP par HTTP.",
+      "category": "IA et développement",
+      "published_at": "2026-12-05T08:55:42+01:00",
+      "source_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+      "source_date": "4 décembre 2026",
+      "is_older": false
+    },
+    {
       "title": "ESP32 : un arrosage automatique avec protections de la pompe",
       "summary": "Le projet ESP32 Failsafe Watering utilise un capteur d’humidité du sol et commande une pompe par impulsions. Le logiciel détecte certaines anomalies du capteur et limite la durée de pompage. Le code est sous licence MIT ; le matériel reste à acheter et le montage doit être testé.",
       "category": "Électronique et bricolage",
@@ -54,33 +81,6 @@
       "source_url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
       "source_date": "30 novembre 2026",
       "is_older": false
-    },
-    {
-      "title": "Razer Edge : premiers pas vers Linux natif",
-      "summary": "Quatre correctifs proposés au noyau Linux le 30 novembre visent les consoles Razer Edge Wi-Fi et 5G. Sur le modèle 5G, le développeur rapporte des essais de l’écran, du GPU, du Wi-Fi et du Bluetooth. Le tactile et la sortie audio restent à compléter : il ne s’agit pas encore d’une distribution prête à installer.",
-      "category": "Linux et matériel",
-      "published_at": "2026-12-02T08:41:20+01:00",
-      "source_url": "https://www.igorslab.de/en/razer-edge-snapdragon-g3x-gen-1-native-linux-support/",
-      "source_date": "1 décembre 2026",
-      "is_older": false
-    },
-    {
-      "title": "GitHub Copilot pour JetBrains : des tâches programmables",
-      "summary": "La mise à jour annoncée le 30 novembre introduit en préversion la planification de tâches récurrentes dans Copilot pour JetBrains, ainsi que de nouvelles options de modèles. L’accès dépend de l’offre Copilot ; la gratuité intégrale n’est pas garantie.",
-      "category": "IA et développement",
-      "published_at": "2026-12-02T08:41:20+01:00",
-      "source_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-      "source_date": "30 novembre 2026",
-      "is_older": false
-    },
-    {
-      "title": "Raspberry Pi : fabriquer une bibliothèque numérique hors connexion",
-      "summary": "Toby Roberts décrit un serveur domestique autonome avec Kiwix pour consulter Wikipédia et des guides de réparation sans Internet, via un point d’accès Wi-Fi. Son prototype utilise aussi Jellyfin et des récepteurs radio SDR. Le tutoriel gratuit explique une version simplifiée ; le matériel reste à financer et ne remplace pas un kit de secours classique.",
-      "category": "Électronique et bricolage",
-      "published_at": "2026-12-02T08:41:20+01:00",
-      "source_url": "https://www.raspberrypi.com/news/keep-calm-and-carry-raspberry-pi-the-computer-in-my-three-day-kit/",
-      "source_date": "25 novembre 2026",
-      "is_older": true
     }
   ]
 }
