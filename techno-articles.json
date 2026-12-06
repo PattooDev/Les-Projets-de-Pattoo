@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "title": "BetterSpice : simuler des circuits électroniques dans le navigateur",
+      "summary": "Ce simulateur libre écrit en Rust permet de construire des circuits, de modifier les composants pendant la simulation et d’observer les signaux. Un tutoriel facilite la prise en main. Licence AGPL 3.0, version web sans installation.",
+      "category": "Électronique et bricolage",
+      "published_at": "2026-12-06T08:12:37+01:00",
+      "source_url": "https://hackaday.com/2026/12/04/a-better-spice/",
+      "source_date": "4 décembre 2026",
+      "is_older": false
+    },
+    {
+      "title": "LocalAI 5.2.0 : automatisations et IA locale",
+      "summary": "Cette version introduit des workflows à plusieurs étapes déclenchés notamment par des fichiers entrants, avec validation humaine facultative. Elle améliore aussi la gestion de la mémoire et le traitement des modèles via llama.cpp.",
+      "category": "IA et développement",
+      "published_at": "2026-12-06T08:12:37+01:00",
+      "source_url": "https://github.com/mudler/LocalAI/releases/tag/v5.2.0",
+      "source_date": "5 décembre 2026",
+      "is_older": false
+    },
+    {
+      "title": "NVDRIVER-Windows : vers un pilote NVIDIA libre",
+      "summary": "Un projet expérimental écrit en Rust vise à proposer une alternative aux pilotes propriétaires sous Windows. Il en est au stade de la conception : aucun pilote installable n’est disponible.",
+      "category": "Linux et matériel",
+      "published_at": "2026-12-06T08:12:37+01:00",
+      "source_url": "https://www.notebookcheck.net/NVDRIVER-Windows-aims-to-bring-open-source-Nvidia-drivers.1469297.0.html",
+      "source_date": "5 décembre 2026",
+      "is_older": false
+    },
+    {
       "title": "FyshOS 0.1 : un nouveau bureau Linux écrit en Go",
       "summary": "Cette distribution basée sur Debian propose Tyde, un bureau utilisant Go et Fyne sous X.org, avec ses propres applications. Cette première version reste jeune : mieux vaut la tester avant de remplacer son système habituel.",
       "category": "Linux et matériel",
@@ -53,33 +80,6 @@
       "source_url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
       "source_date": "1 décembre 2026",
       "published_at": "2026-12-04T08:21:54+01:00",
-      "is_older": false
-    },
-    {
-      "title": "Ohmwork : apprendre l’électronique avec des circuits interactifs",
-      "summary": "Ce cours libre propose des simulations modifiables dans le navigateur, sans installation ni compte. Les leçons abordent les composants, les signaux et l’analyse de cartes comme Arduino Uno et Raspberry Pi Pico. Le projet est sous licence MIT.",
-      "category": "Électronique et bricolage",
-      "published_at": "2026-12-03T08:34:21+01:00",
-      "source_url": "https://news.lavx.hu/article/linjiejim-ohmwork-interactive-electronics-lessons-with-live-simulations-2026-12-02",
-      "source_date": "2 décembre 2026",
-      "is_older": false
-    },
-    {
-      "title": "SadServers : douze défis Linux dans le navigateur",
-      "summary": "Du 1er au 12 décembre, un calendrier de dépannage propose des exercices pratiques sur Docker, Bash, systemd et les bases de données. La participation est gratuite pendant l’événement, avec des limites quotidiennes pour les comptes gratuits.",
-      "category": "Linux et matériel",
-      "published_at": "2026-12-03T08:34:21+01:00",
-      "source_url": "https://news.lavx.hu/fr/article/sadservers-lance-l-advent-of-sysadmin-2026-avec-12-jours-de-defis-pratiques-linux-et-devops",
-      "source_date": "2 décembre 2026",
-      "is_older": false
-    },
-    {
-      "title": "Raspberry Pi OS : des images système actualisées chaque jour",
-      "summary": "Raspberry Pi annonce des images d’installation quotidiennes pour réduire le risque d’installer des logiciels comportant des failles déjà corrigées. Le navigateur devient un choix lors de la configuration initiale. Les systèmes existants doivent toujours être mis à jour régulièrement.",
-      "category": "Linux et matériel",
-      "published_at": "2026-12-03T08:34:21+01:00",
-      "source_url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
-      "source_date": "30 novembre 2026",
       "is_older": false
     }
   ]
